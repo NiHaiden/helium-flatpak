@@ -41,7 +41,7 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
-    <release version="0.23.3.1" date="2026-12-18">
+    <release version="0.23.4.1" date="2026-12-19">
       <description>
         <p>Automated Flatpak metadata</p>
       </description>
